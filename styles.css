@@ -313,3 +313,41 @@ body.light-mode {
   color: var(--green);
   margin-right: 0.5rem;
 }
+
+/* ===== DISEÑO RESPONSIVE (MÓVILES) ===== */
+@media (max-width: 650px) {
+  .header h1 {
+    font-size: 2rem;
+  }
+  
+  .controls {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .controls input,
+  .controls select {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .grid {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 1rem;
+  }
+
+  .modal-hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 1.5rem;
+  }
+  
+  .modal-hero img {
+    max-width: 180px;
+    margin: 0 auto;
+  }
+
+  .modal-inner .facts {
+    text-align: left;
+  }
+}
