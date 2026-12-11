@@ -132,13 +132,22 @@ body.light-mode {
   text-align: left;
   display: flex;
   flex-direction: column;
-  transition: border-color 0.3s, transform 0.2s;
+  transition: border-color 0.3s, transform 0.2s, box-shadow 0.3s;
+}
+
+/* Efecto al pasar el ratón o navegar con teclado */
+.card:hover,
+.card:focus-visible {
+  transform: translateY(-6px); /* Eleva la tarjeta */
+  border-color: var(--green); /* Borde verde */
+  box-shadow: 0 10px 24px rgba(151, 206, 76, 0.2); /* Sombra brillante */
+  outline: none;
 }
 
 .card img {
   width: 100%;
-  aspect-ratio: 1 / 1; /* Obliga a que la imagen sea un cuadrado perfecto */
-  object-fit: cover; /* Recorta la imagen para que no se deforme */
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
   display: block;
 }
 
