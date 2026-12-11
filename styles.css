@@ -135,12 +135,11 @@ body.light-mode {
   transition: border-color 0.3s, transform 0.2s, box-shadow 0.3s;
 }
 
-/* Efecto al pasar el ratón o navegar con teclado */
 .card:hover,
 .card:focus-visible {
-  transform: translateY(-6px); /* Eleva la tarjeta */
-  border-color: var(--green); /* Borde verde */
-  box-shadow: 0 10px 24px rgba(151, 206, 76, 0.2); /* Sombra brillante */
+  transform: translateY(-6px);
+  border-color: var(--green);
+  box-shadow: 0 10px 24px rgba(151, 206, 76, 0.2);
   outline: none;
 }
 
@@ -159,4 +158,34 @@ body.light-mode {
   font-size: 1.2rem;
   color: var(--green);
   margin-bottom: 0.5rem;
+}
+
+/* Texto secundario (estado y especie) */
+.card-body p {
+  color: var(--muted);
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+}
+
+/* Punto de estado (vivo, muerto, desconocido) */
+.status-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 0.5rem;
+}
+
+.alive {
+  background-color: #3fdd5b;
+  box-shadow: 0 0 8px #3fdd5b;
+}
+
+.dead {
+  background-color: #e04a4a;
+}
+
+.unknown {
+  background-color: #b8b8b8;
 }
