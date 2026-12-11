@@ -22,3 +22,14 @@ body {
   line-height: 1.5;
   transition: background 0.3s, color 0.3s;
 }
+
+/* Variables para el Modo Claro */
+body.light-mode {
+  --bg: #f4f6f9;
+  --card-bg: #ffffff;
+  --text: #1a202c;
+  --muted: #4a5568;
+  --border: #cbd5e0;
+  --shadow: 0 4px 18px rgba(0,0,0,.08);
+  background: var(--bg); /* Quitamos el degradado oscuro en modo claro */
+}
