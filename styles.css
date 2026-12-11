@@ -160,7 +160,6 @@ body.light-mode {
   margin-bottom: 0.5rem;
 }
 
-/* Texto secundario (estado y especie) */
 .card-body p {
   color: var(--muted);
   font-size: 0.9rem;
@@ -168,7 +167,6 @@ body.light-mode {
   align-items: center;
 }
 
-/* Punto de estado (vivo, muerto, desconocido) */
 .status-dot {
   display: inline-block;
   width: 10px;
@@ -188,4 +186,35 @@ body.light-mode {
 
 .unknown {
   background-color: #b8b8b8;
+}
+
+/* Botón de Cargar Más */
+.load-more-wrap {
+  text-align: center;
+  margin-top: 3rem;
+  margin-bottom: 2rem;
+}
+
+.load-more {
+  padding: 1rem 2.5rem;
+  border: none;
+  border-radius: 999px;
+  background-color: var(--green);
+  color: #0f1420;
+  font-weight: bold;
+  font-size: 1.1rem;
+  font-family: inherit;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s, box-shadow 0.2s;
+}
+
+.load-more:hover {
+  transform: translateY(-2px);
+  background-color: #b4e665;
+  box-shadow: 0 6px 15px rgba(151, 206, 76, 0.3);
+}
+
+/* Clase para ocultar elementos */
+.load-more.hidden {
+  display: none;
 }
