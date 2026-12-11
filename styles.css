@@ -1,0 +1,24 @@
+:root {
+  --bg: #0f1420;
+  --card-bg: #1e2740;
+  --text: #eaf2ff;
+  --muted: #8b9ac0;
+  --green: #97ce4c;
+  --border: #2d3a5a;
+  --radius: 16px;
+  --shadow: 0 4px 18px rgba(0,0,0,.35);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Trebuchet MS", system-ui, -apple-system, sans-serif;
+  background: radial-gradient(circle at 20% 0%, #1c2a4a 0%, var(--bg) 55%);
+  color: var(--text);
+  line-height: 1.5;
+  transition: background 0.3s, color 0.3s;
+}
