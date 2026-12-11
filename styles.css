@@ -114,3 +114,10 @@ body.light-mode {
 .controls select:focus {
   border-color: var(--green);
 }
+
+/* Cuadrícula de personajes (Grid) */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
