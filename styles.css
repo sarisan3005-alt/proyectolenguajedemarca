@@ -214,7 +214,62 @@ body.light-mode {
   box-shadow: 0 6px 15px rgba(151, 206, 76, 0.3);
 }
 
-/* Clase para ocultar elementos */
 .load-more.hidden {
   display: none;
+}
+
+/* ===== ESTILOS DEL MODAL ===== */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.75); /* Fondo oscuro semitransparente */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  padding: 1rem;
+}
+
+.modal.hidden {
+  display: none;
+}
+
+.modal-content {
+  background-color: var(--card-bg);
+  border: 2px solid var(--green);
+  border-radius: var(--radius);
+  width: 100%;
+  max-width: 700px;
+  max-height: 90vh; /* Para que no se salga de la pantalla */
+  overflow-y: auto; /* Añade scroll si el contenido es muy largo */
+  position: relative;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.modal-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background-color: var(--bg);
+  color: var(--text);
+  border: 2px solid var(--border);
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  cursor: pointer;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s, color 0.2s;
+  z-index: 10;
+}
+
+.modal-close:hover {
+  background-color: #e04a4a;
+  color: #fff;
+  border-color: #e04a4a;
 }
