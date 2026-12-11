@@ -225,7 +225,7 @@ body.light-mode {
   left: 0;
   width: 100vw;
   height: 100vh;
-  background-color: rgba(0, 0, 0, 0.75); /* Fondo oscuro semitransparente */
+  background-color: rgba(0, 0, 0, 0.75);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -243,8 +243,8 @@ body.light-mode {
   border-radius: var(--radius);
   width: 100%;
   max-width: 700px;
-  max-height: 90vh; /* Para que no se salga de la pantalla */
-  overflow-y: auto; /* Añade scroll si el contenido es muy largo */
+  max-height: 90vh;
+  overflow-y: auto;
   position: relative;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
 }
@@ -272,4 +272,44 @@ body.light-mode {
   background-color: #e04a4a;
   color: #fff;
   border-color: #e04a4a;
+}
+
+/* ===== INTERIOR DEL MODAL ===== */
+.modal-hero {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.modal-hero img {
+  width: 100%;
+  border-radius: 12px;
+  border: 2px solid var(--border);
+}
+
+.modal-inner h2 {
+  font-size: 1.8rem;
+  color: var(--green);
+  margin-bottom: 0.5rem;
+}
+
+.modal-inner p {
+  color: var(--text);
+  margin-bottom: 0.5rem;
+}
+
+.modal-inner .facts {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  background-color: var(--bg);
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+.modal-inner .facts strong {
+  color: var(--green);
+  margin-right: 0.5rem;
 }
