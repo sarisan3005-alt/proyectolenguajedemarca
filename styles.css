@@ -23,8 +23,8 @@ body {
   transition: background 0.3s, color 0.3s;
 }
 
-/* Variables para el Modo Claro */
-body.light-mode {
+/* MAGIA CSS: Si el body contiene el checkbox marcado, pasamos a modo claro */
+body:has(.theme-checkbox:checked) {
   --bg: #f4f6f9;
   --card-bg: #ffffff;
   --text: #1a202c;
@@ -34,7 +34,11 @@ body.light-mode {
   background: var(--bg);
 }
 
-/* Botón de cambiar tema */
+/* Checkbox oculto y Label como botón */
+.theme-checkbox {
+  display: none;
+}
+
 .theme-toggle {
   position: fixed;
   top: 1.5rem;
@@ -52,10 +56,22 @@ body.light-mode {
   justify-content: center;
   z-index: 1000;
   transition: transform 0.2s, background 0.3s;
+  user-select: none;
 }
 
 .theme-toggle:hover {
   transform: scale(1.1);
+}
+
+/* Cambiar emoji de luna a sol */
+body:has(.theme-checkbox:checked) .theme-toggle::after {
+  content: "☀️";
+}
+body:has(.theme-checkbox:checked) .theme-toggle {
+  font-size: 0;
+}
+body:has(.theme-checkbox:checked) .theme-toggle::after {
+  font-size: 1.5rem;
 }
 
 /* Estilos del Header */
@@ -128,19 +144,16 @@ body.light-mode {
   border: 2px solid var(--border);
   border-radius: var(--radius);
   overflow: hidden;
-  cursor: pointer;
   text-align: left;
   display: flex;
   flex-direction: column;
   transition: border-color 0.3s, transform 0.2s, box-shadow 0.3s;
 }
 
-.card:hover,
-.card:focus-visible {
+.card:hover {
   transform: translateY(-6px);
   border-color: var(--green);
   box-shadow: 0 10px 24px rgba(151, 206, 76, 0.2);
-  outline: none;
 }
 
 .card img {
@@ -264,7 +277,6 @@ body.light-mode {
   display: flex;
   align-items: center;
   justify-content: center;
-  transition: background-color 0.2s, color 0.2s;
   z-index: 10;
 }
 

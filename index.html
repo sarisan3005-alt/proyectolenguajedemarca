@@ -8,7 +8,9 @@
 </head>
 <body>
   
-  <button id="theme-toggle" class="theme-toggle" aria-label="Cambiar tema">🌙</button>
+  <!-- Checkbox oculto y Label para el modo oscuro/claro -->
+  <input type="checkbox" id="theme-toggle" class="theme-checkbox">
+  <label for="theme-toggle" class="theme-toggle" aria-label="Cambiar tema">🌙</label>
 
   <header class="header">
     <h1>Personajes del multiverso</h1>
@@ -34,7 +36,38 @@
     </section>
 
     <p id="status-msg" class="status" role="status"></p>
-    <section id="grid" class="grid" aria-live="polite"></section>
+    
+    <!-- Grid con los 3 primeros personajes -->
+    <section id="grid" class="grid">
+      
+      <!-- Rick Sanchez -->
+      <article class="card">
+        <img src="https://rickandmortyapi.com/api/character/avatar/1.jpeg" alt="Rick Sanchez" loading="lazy">
+        <div class="card-body">
+          <h2>Rick Sanchez</h2>
+          <p><span class="status-dot alive"></span>Vivo · Humano</p>
+        </div>
+      </article>
+
+      <!-- Morty Smith -->
+      <article class="card">
+        <img src="https://rickandmortyapi.com/api/character/avatar/2.jpeg" alt="Morty Smith" loading="lazy">
+        <div class="card-body">
+          <h2>Morty Smith</h2>
+          <p><span class="status-dot alive"></span>Vivo · Humano</p>
+        </div>
+      </article>
+
+      <!-- Summer Smith -->
+      <article class="card">
+        <img src="https://rickandmortyapi.com/api/character/avatar/3.jpeg" alt="Summer Smith" loading="lazy">
+        <div class="card-body">
+          <h2>Summer Smith</h2>
+          <p><span class="status-dot alive"></span>Vivo · Humano</p>
+        </div>
+      </article>
+
+    </section>
   </main>
 
   <div class="load-more-wrap">
@@ -47,7 +80,6 @@
       <div id="modal-body"></div>
     </div>
   </div>
-  
-  <script src="app.js" defer></script>
+
 </body>
 </html>
